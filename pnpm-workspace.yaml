@@ -1,0 +1,8 @@
+allowBuilds:
+  '@prisma/engines': true
+  pnpm: true
+  prisma: true
+minimumReleaseAgeExclude:
+  - eslint-scope@9.1.3
+  - eslint@10.17.0
+  - lucide-react@1.90.0
